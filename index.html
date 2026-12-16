@@ -1,0 +1,234 @@
+﻿<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nirmal Karthik | Software Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <header>
+      <a class="brand" href="#home" aria-label="Home"
+        ><svg viewBox="0 0 72 36">
+          <path
+            fill="white"
+            d="M0 34 8 2H17L31 21 36 2H45L37 34H28L14 15 9 34Z"
+          />
+          <path
+            fill="#42edff"
+            d="M41 34 45 17 61 2H72L53 19 65 34H53L47 26 45 34Z"
+          /></svg
+        ><span>NK<span class="cyan">.DEV</span></span></a
+      >
+      <nav>
+        <a href="#home" class="active">Home</a><a href="#about">About</a
+        ><a href="#projects">Projects</a><a href="#skills">Skills</a>
+      </nav>
+      <div class="tools">
+        <button
+          id="motion"
+          aria-label="Pause animation"
+          title="Toggle animation"
+        >
+          Ⅱ</button
+        ><a class="outline" href="#contact">Contact <span>↗</span></a>
+      </div>
+    </header>
+    <main>
+      <section id="home">
+        <div class="intro">
+          <div class="label"><i></i> Available for work</div>
+          <h1>Nirmal<br /><span>Karthik</span></h1>
+          <h2><b>&gt;_</b> Software Developer</h2>
+          <p>
+            I build fast, reliable web applications and the backend systems that
+            power them.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="primary">View projects <span>→</span></a
+            ><a class="outline" href="#contact">Get in touch <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hud" aria-hidden="true"><canvas></canvas></div>
+        <footer>
+          <div><i></i> System online</div>
+          <a href="#about">⌄ &nbsp; Scroll to explore</a>
+          <div><time></time> UTC <em></em></div>
+        </footer>
+      </section>
+      <section id="about">
+        <div>
+          <small>01 / Profile</small>
+          <h3>About me</h3>
+          <div class="profile-terminal">
+            <div class="terminal-bar" aria-hidden="true">nirmal@portfolio ~</div>
+            <div class="terminal-body">
+              <div aria-hidden="true"><span class="prompt">~ $</span> whoami</div>
+              <p>
+                I'm Nirmal, a software developer who enjoys working across the stack.
+                I like turning complex workflows into simple interfaces, then tracing
+                each request down to the database to see where I can make it faster.
+              </p>
+              <div class="prompt" aria-hidden="true">~ $ <span class="caret"></span></div>
+            </div>
+          </div>
+        </div>
+        <svg class="profile-stack" viewBox="0 0 480 310" role="img" aria-label="Application layers from React through Spring Boot to PostgreSQL">
+          <defs>
+            <pattern id="profileDots" width="16" height="16" patternUnits="userSpaceOnUse">
+              <circle cx="8" cy="8" r="1" fill="#214253"/>
+            </pattern>
+            <linearGradient id="plate" x2="1" y2="1">
+              <stop stop-color="#155367"/><stop offset="1" stop-color="#061624"/>
+            </linearGradient>
+            <g id="layer" stroke-linejoin="round">
+              <path d="M-119 0v13L0 70l119-57V0" fill="#07202f"/>
+              <path d="M-119 0 0-57 119 0 0 57Z" fill="url(#plate)"/>
+              <path d="M-101 0 0-48 101 0 0 48Z" fill="none" opacity=".35"/>
+              <path d="M65 32l24-12" stroke-width="3"/>
+            </g>
+          </defs>
+          <rect width="480" height="310" fill="url(#profileDots)"/>
+          <path d="M4 24V4h20m432 0h20v20M4 286v20h20m432 0h20v-20" fill="none" stroke="#368595"/>
+          <g transform="translate(153 230)" color="#47c2e0">
+            <g class="profile-unit" style="animation-delay:-0s">
+              <use href="#layer" stroke="currentColor"/>
+              <path d="M-21-10a21 7 0 1 0 42 0a21 7 0 1 0-42 0v20a21 7 0 0 0 42 0v-20M-21 0a21 7 0 0 0 42 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M104-12h64" stroke="currentColor" opacity=".45"/>
+              <path class="signal" d="M104-12h64" stroke="currentColor" stroke-width="3"/>
+              <circle cx="168" cy="-12" r="3" fill="currentColor"/>
+              <text x="182" y="-6" fill="#def6ff">PostgreSQL</text>
+            </g>
+          </g>
+          <g transform="translate(153 150)" color="#ff9940">
+            <g class="profile-unit" style="animation-delay:-1s">
+              <use href="#layer" stroke="currentColor"/>
+              <path d="M-30 0h14l8-14L4 14l9-14h17" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M104-12h64" stroke="currentColor" opacity=".45"/>
+              <path class="signal" d="M104-12h64" stroke="currentColor" stroke-width="3"/>
+              <circle cx="168" cy="-12" r="3" fill="currentColor"/>
+              <text x="182" y="-6" fill="#def6ff">Spring Boot</text>
+            </g>
+          </g>
+          <g transform="translate(153 70)" color="#45eaff">
+            <g class="profile-unit" style="animation-delay:-2s">
+              <use href="#layer" stroke="currentColor"/>
+              <path d="M-15-10l-15 10 15 10M15-10 30 0 15 10M6-14-6 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M104-12h64" stroke="currentColor" opacity=".45"/>
+              <path class="signal" d="M104-12h64" stroke="currentColor" stroke-width="3"/>
+              <circle cx="168" cy="-12" r="3" fill="currentColor"/>
+              <text x="182" y="-6" fill="#def6ff">React</text>
+            </g>
+          </g>
+        </svg>
+      </section>
+      <section id="projects">
+        <small>02 / Sample work</small>
+        <h3>Projects</h3>
+        <details>
+          <summary>Pulse <small>React / WebSockets</small></summary>
+          <p>
+            A live service monitor that groups response times and errors by
+            endpoint. A rolling history helps teams pinpoint when a slowdown
+            started.
+          </p>
+        </details>
+        <details>
+          <summary>Orbit <small>Next.js / PostgreSQL</small></summary>
+          <p>
+            A planning board for small teams. Drag tasks between milestones and
+            filter by owner to spot gaps in the next release.
+          </p>
+        </details>
+        <details>
+          <summary>Relay <small>Node.js / Redis</small></summary>
+          <p>
+            A background job queue with scheduled retries and a dashboard for
+            inspecting failed tasks before replaying them.
+          </p>
+        </details>
+      </section>
+      <section id="skills">
+        <small>03 / Toolkit</small>
+        <h3>Skills</h3>
+        <div class="skill-grid">
+          <article>
+            <h4>Java &amp; Spring</h4>
+            <ul>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
+              <li>Spring Data JPA</li>
+              <li>Spring Cloud Gateway</li>
+              <li>Eureka Server</li>
+            </ul>
+          </article>
+          <article>
+            <h4>APIs &amp; messaging</h4>
+            <ul>
+              <li>REST APIs</li>
+              <li>Microservices</li>
+              <li>OAuth 2.0</li>
+              <li>JWT</li>
+              <li>WebSockets</li>
+              <li>RabbitMQ</li>
+              <li>Kafka</li>
+              <li>Swagger / OpenAPI</li>
+            </ul>
+          </article>
+          <article>
+            <h4>Web development</h4>
+            <ul>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+            </ul>
+          </article>
+          <article>
+            <h4>Data &amp; persistence</h4>
+            <ul>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>Hibernate</li>
+              <li>Redis</li>
+            </ul>
+          </article>
+          <article>
+            <h4>Cloud &amp; delivery</h4>
+            <ul>
+              <li>Microsoft Azure</li>
+              <li>Azure DevOps</li>
+              <li>Docker</li>
+              <li>Git</li>
+              <li>CI/CD</li>
+              <li>Render</li>
+            </ul>
+          </article>
+          <article>
+            <h4>Fundamentals &amp; tools</h4>
+            <ul>
+              <li>Data structures</li>
+              <li>Object-oriented programming</li>
+              <li>VS Code</li>
+              <li>IntelliJ IDEA</li>
+              <li>Eclipse</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="contact">
+        <small>04 / Contact</small>
+        <h3>Get in touch</h3>
+        <div class="contact-actions">
+          <a class="email" href="mailto:nirmalkarthiks210@gmail.com">nirmalkarthiks210@gmail.com</a>
+          <a class="outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nirmalkarthiks210@gmail.com" target="_blank" rel="noopener noreferrer">Open in Gmail <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="back-top" href="#home">↑ Back to top</a>
+      </section>
+    </main>
+    <script src="hud.js"></script>
+  </body>
+</html>
