@@ -1,4 +1,4 @@
-﻿const canvas=document.querySelector('canvas'), c=canvas.getContext('2d')
+const canvas=document.querySelector('canvas'), c=canvas.getContext('2d')
 const tau=2*Math.PI, cyan='#49efff', gold='#ff9940'
 let seed=43
 function random(){seed=seed*16807%2147483647;return seed/2147483647}
@@ -12,6 +12,9 @@ function line(points,color,w=1){
 }
 const hudFont=getComputedStyle(document.body).fontFamily
 function draw(t){
+ // Rebuild the centered coordinate system even after a canvas context reset.
+ const k=Math.min(canvas.width,canvas.height)/800
+ c.setTransform(k,0,0,k,canvas.width/2,canvas.height/2)
  c.clearRect(-400,-400,800,800)
  for(const [x,y,z] of stars){
  c.fillStyle='rgba(94,222,255,'+z*z*.7+')';c.fillRect(x,y,z*2,z*2)
@@ -71,9 +74,10 @@ function update(){
 }
 button.onclick=()=>{paused=!paused;update()}
 update()
+canvas.addEventListener('contextrestored',()=>draw(elapsed))
 new ResizeObserver(()=>{
  canvas.width=canvas.height=Math.min(1700,Math.round(canvas.clientWidth*devicePixelRatio))
- const k=canvas.width/800;c.setTransform(k,0,0,k,400*k,400*k);draw(elapsed)
+ draw(elapsed)
 }).observe(canvas)
 function frame(now){
  if(now-previous>=32){
@@ -104,7 +108,7 @@ function trackCursor(event){
   hideCursorRing()
   return
  }
- cursorRing.style.transform='translate3d('+event.clientX+'px,'+event.clientY+'px,0)'
+ cursorRing.style.translate=event.clientX+'px '+event.clientY+'px'
  cursorRing.classList.toggle('interactive',!!event.target.closest('a,button,summary'))
  cursorRing.classList.add('visible')
 }
